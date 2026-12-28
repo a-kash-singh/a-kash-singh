@@ -43,7 +43,7 @@ Prev: SRE @ [VMware](https://www.vmware.com/) (1,000+ vCPU prod K8s, Gatling, Dy
 | [**manifestproof**](https://github.com/a-kash-singh/manifestproof) | Says what a Kubernetes upgrade will do to the running cluster ([demo](https://a-kash-singh.github.io/manifestproof/)) |
 | [**sopsproof**](https://github.com/a-kash-singh/sopsproof) | Checks a SOPS repo without any key: who can still read what, and what was never encrypted ([demo](https://a-kash-singh.github.io/sopsproof/)) |
 | [**costshape**](https://github.com/a-kash-singh/costshape) | Says what makes a Terraform plan cost more, without prices ([demo](https://a-kash-singh.github.io/costshape/)) |
-| [**alertproof**](https://github.com/a-kash-singh/alertproof) | Finds Prometheus alert tests that would not notice a broken alert |
+| [**alertproof**](https://github.com/a-kash-singh/alertproof) | Finds Prometheus alert tests that would not notice a broken alert ([demo](https://a-kash-singh.github.io/alertproof/)) |
 | [**Sideport**](https://github.com/a-kash-singh/Sideport) | Native Android File Transfer for Apple Silicon Macs ([site](https://a-kash-singh.github.io/Sideport/)) |
 | [**kube-tailor**](https://github.com/a-kash-singh/kube-tailor) | Go admission webhook that right-sizes DaemonSet requests to each node's real capacity (Karpenter-aware, fail-open) |
 | [**mysqlens**](https://github.com/a-kash-singh/mysqlens) | Local-first MySQL tuner: reads `performance_schema`, finds bad indexes, asks a pluggable LLM for fixes |
