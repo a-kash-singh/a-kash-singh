@@ -39,9 +39,19 @@ Prev: SRE @ [VMware](https://www.vmware.com/) (1,000+ vCPU prod K8s, Gatling, Dy
 
 | repo | what it does |
 |---|---|
+| [**migproof**](https://github.com/a-kash-singh/migproof) | Runs a PostgreSQL migration on hostile, production-sized data before you merge it ([demo](https://a-kash-singh.github.io/migproof/)) |
+| [**manifestproof**](https://github.com/a-kash-singh/manifestproof) | Says what a Kubernetes upgrade will do to the running cluster ([demo](https://a-kash-singh.github.io/manifestproof/)) |
+| [**sopsproof**](https://github.com/a-kash-singh/sopsproof) | Checks a SOPS repo without any key: who can still read what, and what was never encrypted ([demo](https://a-kash-singh.github.io/sopsproof/)) |
+| [**costshape**](https://github.com/a-kash-singh/costshape) | Says what makes a Terraform plan cost more, without prices ([demo](https://a-kash-singh.github.io/costshape/)) |
+| [**alertproof**](https://github.com/a-kash-singh/alertproof) | Finds Prometheus alert tests that would not notice a broken alert |
+| [**Sideport**](https://github.com/a-kash-singh/Sideport) | Native Android File Transfer for Apple Silicon Macs ([site](https://a-kash-singh.github.io/Sideport/)) |
 | [**kube-tailor**](https://github.com/a-kash-singh/kube-tailor) | Go admission webhook that right-sizes DaemonSet requests to each node's real capacity (Karpenter-aware, fail-open) |
 | [**mysqlens**](https://github.com/a-kash-singh/mysqlens) | Local-first MySQL tuner: reads `performance_schema`, finds bad indexes, asks a pluggable LLM for fixes |
 | [**aws-cost-anomaly-alert**](https://github.com/a-kash-singh/aws-cost-anomaly-alert) | Lambda bot that drops AWS cost anomalies into Slack before finance finds them |
+
+### Bugs I fixed elsewhere:
+
+[28 merged pull requests](https://github.com/pulls?q=is%3Apr+author%3Aa-kash-singh+is%3Amerged+-user%3Aa-kash-singh) in 10 projects (December 2026), among them [OpenMetadata](https://github.com/open-metadata/OpenMetadata), [pgschema](https://github.com/pgplex/pgschema), [filesql](https://github.com/nao1215/filesql), [dbhub](https://github.com/bytebase/dbhub), [sops](https://github.com/getsops/sops).
 
 ### Toolbox:
 
